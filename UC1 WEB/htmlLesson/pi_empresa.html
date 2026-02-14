@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Empresas</title>
+</head>
+
+<body>
+    <h2>Empresas</h2>
+    <p>Faça o cadastro da sua empresa aqui!</p>
+
+    <hr />
+    <form action="" onsubmit="cadastrar(event)">
+        <label for="nomeEmpresa">Digite o nome da sua empresa: *</label><br />
+        <input type="text" id="nomeEmpresa" /> <br /> <br />
+
+        <label for="emailEmpresa">Digite o Email da sua empresa: *</label><br />
+        <input type="email" id="emailEmpresa" /> <br /> <br />
+
+        <label for="enderecoEmpresa">Digite o endereco da sua empresa: *</label><br />
+        <input type="text" id="enderecoEmpresa" /> <br /> <br />
+
+        <label for="senhaEmpresa">Digite sua senha: *</label><br />
+        <input type="password" id="senhaEmpresa" /> <br /> <br />
+
+        <label for="senhaEmpresaNovamente">Digite sua senha novamente: *</label><br />
+        <input type="password" id="senhaEmpresaNovamente" /> <br /> <br />
+
+        <label for="cnpjEmpresa">Digite o cnpj da sua empresa: *</label><br />
+        <input type="text" id="cnpjEmpresa" /> <br /> <br />
+
+        <label for="areaAtuacao">Area de atuação: *</label><br />
+        <input type="text" id="areaAtuacao" /> <br /> <br />
+
+        <label for="telefone">Telefone da empresa: *</label><br />
+        <input type="text" id="telefone" /> <br /> <br />
+
+        <label for="outroContato">Outro contato: </label><br />
+        <input type="text" id="outroContato" /> <br /> <br />
+
+        <label for="premium"><strong>Você tem interesse em se tornar premium? *</strong></label>
+        <input type="checkbox" id="premium" />
+        <p>O premium aumenta a quantidade de postagens e vagas à serem anunciadas</p>
+
+        <button type="reset">cancelar</button>
+        <button type="submit">Salvar</button>
+    </form>
+    <hr>
+
+    <h2>Listagem de Empresas</h2>
+    <p>Aqui se encontra todas as empresas cadastradas!</p>
+
+    <hr>
+    <table class="tabelaEmpresas" border="">
+        <thead>
+            <tr>
+                <td>Nome</td>
+                <td>Email</td>
+                <td>Endereco</td>
+                <td>Cnpj</td>
+                <td>Área</td>
+                <td>telefone</td>
+                <td>Outro contato</td>
+                <td>Premium</td>
+            </tr>
+        </thead>
+    </table>
+
+
+
+</body>
+
+</html>
+
+<script>
+    function cadastrar(e) {
+        e.preventDefault();
+        let nome = document.querySelector("#nomeEmpresa").value;
+        let email = document.querySelector("#emailEmpresa").value;
+        let endereco = document.querySelector("#enderecoEmpresa").value;
+        let senhaEmpresa = document.querySelector("#senhaEmpresa").value;
+        let senhaEmpresaNovamente = document.querySelector("#senhaEmpresaNovamente").value;
+        let cnpj = document.querySelector("#cnpjEmpresa").value;
+        let area = document.querySelector("#areaAtuacao").value;
+        let tel = document.querySelector("#telefone").value;
+        let cont2 = document.querySelector("#outroContato").value;
+        let premium = document.querySelector("#premium");
+        let table = document.querySelector(".tabelaEmpresas");
+        
+
+        if(senhaEmpresa != senhaEmpresaNovamente) {
+            alert("As senhas não coincidem, insira a senha novamente");
+            return
+        }
+
+        if (premium.checked) {
+            premium = "Sim"
+        } else {
+            premium = "Não"
+        }
+
+        let novaEmpresa = `<tr>
+                                 <td>${nome}</td>
+                                 <td>${email}</td>
+                                 <td>${endereco}</td>
+                                 <td>${cnpj}</td>
+                                 <td>${area}</td>
+                                 <td>${tel}</td>
+                                 <td>${cont2}</td>
+                                 <td>${premium}</td>
+                             </tr>`
+
+
+        table.innerHTML += novaEmpresa;
+    }
+
+
+
+</script>

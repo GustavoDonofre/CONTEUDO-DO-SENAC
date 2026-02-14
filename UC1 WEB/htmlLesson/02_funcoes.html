@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funções</title>
+</head>
+
+<body>
+    <a href="./04_atividade.html"><button>voltar</button> </a>
+    <h1>Funções!</h1>
+    <p>Como criar funções em js e misturar com HTML</p>
+    <button onclick="mostrarMensagem()">Mostrar mensagem</button>
+    <button onclick="mostrarSalario()">Mostrar Salário</button>
+    <button class="nome" onclick="digiteNome()">Digite seu nome</button>
+</body>
+
+</html>
+
+<script>
+    function mostrarMensagem() {
+        let nome = "Astolppho";
+        console.log(`Seje bem vindo(a) ${nome}`);
+        window.alert(`Seje bem vindo(a) ${nome}`);
+    }
+
+    function mostrarSalario() {
+        let salario = 1500;
+        let bonus = 200;
+        let inss = 30;
+        let salarioLiquido = salario + bonus - inss
+        window.alert(`O salário é R$${salario} e o bonus é R$${bonus}.\nPorém será descontado R${inss} do INSS.\n\nTotal a receber R$${salarioLiquido}`);
+    }
+
+    function digiteNome() {
+        let nome = prompt("DIgite o seu nome: ");
+
+        if (nome == null || nome == "") {
+            window.alert(`O nome não pode ser vazio!`);
+            digiteNome();
+            return
+        } else if (nome <= 2) {
+            window.alert('nome inválido, tente novamente...');
+            digiteNome();
+            return
+        }
+        else {
+            return window.alert(`Olá! ${nome}`)
+        }
+
+    }
+</script>

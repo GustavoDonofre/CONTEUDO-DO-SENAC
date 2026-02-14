@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+
+<body>
+    <h1>DOM</h1>
+    <p>Manipular HTML usando javascript</p>
+    <a href="./04_atividade.html"><button>voltar</button> </a>
+    <hr>
+    <p id="mensagem">Aqui aparecerá uma mensagem</p>
+    <button onclick="trocarMensagem()">trocar mensagem</button>
+
+    <hr>
+
+    <p class="diaNoite"></p>
+    <button id="bt2" onclick="trocarDiaNoiteBt1()">🌞</button>
+    <button id="bt1" onclick="trocarDiaNoiteBt2()">🌙</button>
+
+</body>
+
+</html>
+
+<script>
+    function trocarMensagem() {
+        let mensagem = document.querySelector("#mensagem");
+        let trocar = `Acredite nos seus sonhos! (Mentira HAHAHA 💀💀💀💀)`;
+
+        mensagem.innerHTML = trocar;
+    }
+
+    function trocarDiaNoiteBt1() {
+        let bt1 = document.querySelector("#bt1")
+        let mensagem = document.querySelector(".diaNoite");
+        let trocar = `Bom dia! 🌞`;
+        mensagem.innerHTML = trocar;
+    }
+
+    function trocarDiaNoiteBt2() {
+        let bt2 = document.querySelector("#bt2")
+        let mensagem = document.querySelector(".diaNoite");
+        let trocar = `Boa noite! 🌙`;
+        mensagem.innerHTML = trocar;
+    }
+</script>

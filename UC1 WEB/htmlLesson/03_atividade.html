@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <a href="./04_atividade.html"><button>voltar</button> </a>
+    <form action="" onsubmit="submitar()">
+        <p>Nome Completo:</p>
+        <input id="nome" required type="text">
+        <p>E-mail:</p>
+        <input id="email" required type="email">
+        <p>Idade:</p>
+        <input id="idade" required type="number" min="0" max="99">
+        <p>Data de nascimento:</p>
+        <input id="nascimento" required type="date">
+        <p>Telefone:</p>
+        <input id="telefone" required type="tel">
+        <p>Estado:</p>
+        <select> <option id="estado" value="1">São Paulo</option></select>
+        <p>Observações:</p>
+        <textarea id="observacoes" cols="40" rows="4" required></textarea>
+        <br>
+        <button>salvar</button>
+
+    </form>
+</body>
+</html>
+
+<script>
+    function submitar() {
+        let nome = document.querySelector("#nome").value;
+        let email = document.querySelector("#email").value;
+        let idade = document.querySelector("#idade").value;
+        let nascimento = document.querySelector("#nascimento").value;
+        let telefone = document.querySelector("#telefone").value;
+        let estado = document.querySelector("#estado").value;
+        let observacoes = document.querySelector("#observacoes").value;
+
+        window.alert(`Nome: ${nome} \nEmail: ${email} \nIdade: ${idade} \nNascimento: ${nascimento} \nTelefone: ${telefone} \nEstado: ${estado} \nObservações: ${observacoes}`)
+
+    }
+
+
+</script>

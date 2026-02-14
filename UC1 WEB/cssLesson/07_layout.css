@@ -1,0 +1,56 @@
+* {
+    font-family: "Montserrat", sans-serif;
+    
+}
+
+.menuSuperior {
+    /* color: #f1f2f3; */
+    background-color: #fff;
+    text-align: center;
+
+    /* ESPAÇAMENTOS */
+    margin-bottom: 20px;
+    /* ESPAÇAMENTO EXTERNO*/
+    padding: 5px 20px 20px 20px;
+    /* ESPAÇAMENTO INTERNO*/
+    border-radius: 20px;
+    box-shadow: 1px 2px 10px #CCC;
+}
+
+.menuSuperiorBotao {
+    color: #f1f2f3;
+    background-color: #0D3A32;
+    text-decoration: none;
+    align-items: center;
+
+    padding: 4px 25px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 2px 10px #CCC;
+}
+
+.menuSuperiorBotao:hover {
+    background-color: #082520;
+    transition: 0.3s;
+}
+
+.card {
+    border-radius: 15px;
+
+    background-color: #fff;
+    width: 275px;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 1px 2px 10px #CCC;
+}
+
+.cardBotao {
+    background-color: #346b44;
+    border: none;
+    width: 100%;
+}
+
+body {
+    background: #f1f2f3;
+    margin: 50px;
+}

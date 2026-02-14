@@ -1,0 +1,32 @@
+body {
+    background: #f3f3f3;
+}
+
+.menuLateral {
+    position: relative;
+    min-height: 100vh;
+    color: #ffffff;
+    background: #222222;
+}
+
+.menuLateral button {
+    color: #fff;
+}
+
+.menuLateral .list-group a {
+    border-color: #c45902;
+    color: white;
+    background: transparent;
+}
+
+.menuLateral .list-group a:hover {
+    background-color: #414141;
+    transition: 0.3s;
+}
+
+.menuLateralPerfil {
+    position: absolute;
+    bottom: 50px;
+    left: 0;
+    right: 0;
+}

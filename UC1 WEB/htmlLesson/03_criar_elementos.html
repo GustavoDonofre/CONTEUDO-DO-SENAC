@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar elementos</title>
+</head>
+
+<body>
+    <h1>Criar HTML pelo js</h1>
+    <hr>
+
+    
+    <input id="item" placeholder="Digite um item" type="text"/>
+    <button onclick="criar()">Criar</button>
+
+    <ul class="listaCompras">
+        <li>Pão</li>
+        <li>Manteiga</li>
+    </ul>
+
+</body>
+
+</html>
+
+<script>
+    function criar() {
+        let item = document.querySelector("#item").value;
+        let lista = document.querySelector(".listaCompras").innerHTML += `<li>${item}</li>`;
+        
+    }
+
+</script>

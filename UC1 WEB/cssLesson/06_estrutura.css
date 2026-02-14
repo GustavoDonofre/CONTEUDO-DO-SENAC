@@ -1,0 +1,21 @@
+* {
+    text-align: center;
+    background-color: rgb(87, 85, 87);
+    font-family: arial;
+}
+
+
+h1 {
+    background-color: black;
+    color: rgb(255, 0, 0);
+}
+
+p {
+    background-color: rgb(53, 52, 52);
+    color: white;   
+}
+
+.textoDestaque {
+    font-weight: bold;
+    color: rgb(211, 1, 1);
+}

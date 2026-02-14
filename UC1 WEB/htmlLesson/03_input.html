@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input</title>
+</head>
+
+<body>
+    <h1>Inputs</h1>
+    <p>como criar campos de interação com o usuário</p>
+    <hr>
+
+    <form action="" onsubmit="salvarInfo()">
+        <label for="nomeUsuario">Digite seu nome: </label>
+        <input id="nomeUsuario" minlength="3" required placeholder="seu nome de usuário" type="text" />
+
+        <label for="senhaUsuario">Digite sua senha: </label>
+        <input id="senhaUsuario" minlength="3" required placeholder="sua senha" type="password" />
+
+
+        <button id="salvar">Salvar</button>
+    </form>
+    <p class="resposta"></p>
+
+    <hr>
+    <img src="https://media1.tenor.com/m/6Ruw_PwEnv0AAAAd/kaneki-dance.gif" alt="dancing">
+</body>
+
+</html>
+
+<script>
+
+    function salvarInfo() {
+        let nomeUsuario = document.querySelector("#nomeUsuario").value;
+        let senhaUsuario = document.querySelector("#senhaUsuario").value;
+        let resposta = document.querySelector(".resposta");
+
+
+        console.log(nomeUsuario, senhaUsuario);
+
+        if (senhaUsuario == "123") {
+            let mensagem = `Logado com sucesso!`;
+            alert(mensagem);
+        } else {
+            let mensagem = `Senha incorreta...`;
+            alert(mensagem);
+        }
+    }
+
+</script>
